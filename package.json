@@ -1,0 +1,23 @@
+{
+  "name": "scrollstop-scraper-backend",
+  "version": "1.0.0",
+  "description": "TikTok Intelligence Platform - Trends, Competitor Analysis, Sound Monitoring",
+  "main": "scrollstop-backend-production.js",
+  "type": "module",
+  "scripts": {
+    "start": "node scrollstop-backend-production.js",
+    "dev": "node scrollstop-backend-production.js"
+  },
+  "keywords": ["tiktok", "scraper", "playwright", "intelligence"],
+  "author": "ScrollStop",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "playwright": "^1.40.1",
+    "cors": "^2.8.5",
+    "express-rate-limit": "^7.1.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
